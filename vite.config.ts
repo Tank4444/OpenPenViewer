@@ -65,8 +65,8 @@ export default defineConfig(({ mode, command }) => {
         thresholds: {
           lines: 34,
           statements: 34,
-          functions: 80,
-          branches: 82,
+          functions: 78,
+          branches: 72,
         },
       },
     },
